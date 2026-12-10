@@ -24,7 +24,6 @@ x-airflow-common: &airflow-common
     AIRFLOW__PROVIDERS_JDBC__ALLOW_DRIVER_CLASS_IN_EXTRA: "true"
     AIRFLOW__PROVIDERS_JDBC__ALLOW_DRIVER_PATH_IN_EXTRA: "true"
     PYTHONPATH: "/opt/airflow/dags/airflow-dags:/opt/airflow/dags/airflow-dags-detru:/opt/airflow/dags/airflow-dags-delog"
-    RO_DOU__DAG_CONF_DIR: /opt/airflow/dags/airflow-dags/ro_dou/dag_confs
     FASTETL_DEV: "true"
     # Força uso de certificados do sistema (Thawte já está incluído via update-ca-certificates)
     SSL_CERT_FILE: "/etc/ssl/certs/ca-certificates.crt"
@@ -39,7 +38,6 @@ x-airflow-common: &airflow-common
     # plugins
     - ../FastETL/fastetl:/opt/airflow/plugins/fastetl
     - ../airflow_commons:/opt/airflow/plugins/airflow_commons
-    - ../Ro-dou/src:/opt/airflow/dags/ro_dou_src
     # great expectations
     - ../airflow-great-expectations:/opt/airflow/include/great_expectations
     # logs

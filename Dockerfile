@@ -62,9 +62,7 @@ RUN set -euo pipefail; \
    pip install --no-cache-dir -r /tmp/fastetl-requirements.txt) || true; \
   python -c "import fastetl" || (echo 'Erro: módulo fastetl não está instalado (plugins dependem dele).' && exit 1)
 
-RUN pip install --no-cache-dir -r \
-    https://raw.githubusercontent.com/gestaogovbr/Ro-dou/main/requirements.txt && \
-    pip install --no-cache-dir \
+RUN pip install --no-cache-dir \
     apache-airflow-providers-microsoft-mssql==4.0.0 \
     apache-airflow-providers-samba==4.9.0 \
     apache-airflow-providers-odbc==4.9.0 \

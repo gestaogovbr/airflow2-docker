@@ -89,7 +89,7 @@ Airflow assim como o repositório contendo as **DAGs** de fato.
 ## 2. Importando Plugins e DAGs
 
 As DAGs desenvolvidas na Seges utilizam 3 frameworks (plugins). O
-**FastETL** e **Ro-dou**, que estão aberto no github, e o **airflow_commons**.
+**FastETL** e o **airflow_commons**.
 
 ### 2.1. Plugins e códigos auxiliares
 
@@ -109,15 +109,7 @@ criar um script no **airflow_commons**, e importá-lo nos diversos
 projetos. A evolução seria esta função ser levada oficialmente ao
 FastETL, para assim ser utilizada mais amplamente e melhor evoluída.
 
-#### 2.1.3. 🔗 [Ro-dou](https://github.com/gestaogovbr/Ro-dou)
-
-O Ro-dou é uma ferramenta para gerar dinamicamente DAGs no Apache Airflow
-que fazem clipping do Diário Oficial da União (DOU) e dos Diários Oficiais
-de municípios por meio do Querido Diário (QD). Receba notificações
-(email, slack, discord ou outros) de todas as publicações que contenham
-as palavras chaves que você definir.
-
-#### 2.1.4. 🔗 [airflow-great-expectations](https://git.economia.gov.br/seges-cginf/airflow-great-expectations)
+#### 2.1.3. 🔗 [airflow-great-expectations](https://git.economia.gov.br/seges-cginf/airflow-great-expectations)
 
 Repositório com jupyter notebook para criação de expectations para DAGs
 do Airflow.
@@ -140,7 +132,6 @@ A partir do repositório superior ao `airflow2-docker` clonado em
 # plugins
 git clone https://github.com/gestaogovbr/FastETL.git && \
 git clone https://git.economia.gov.br/seges-cginf/airflow_commons.git && \
-git clone https://github.com/gestaogovbr/Ro-dou.git && \
 git clone https://git.economia.gov.br/seges-cginf/airflow-great-expectations && \
 # DAGs
 git clone https://git.economia.gov.br/seges-cginf/airflow-dags.git && \
