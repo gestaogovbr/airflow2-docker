@@ -48,7 +48,8 @@ jobs:
           push: true
           tags: |
             ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${{ env.RC_TAG }}
-      ## Remove kube triggers
+
+      ## Removed Kube-deploys trigger for dev
       # - name: Trigger kube-deploys (update airflow-dev/custom-values.yml)
       #   env:
       #     PERSONAL_ACCESS_TOKEN: ${{ secrets.PAT_KUBE_DEPLOYS }}
@@ -97,7 +98,8 @@ jobs:
             -t "${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${VERSION}" \
             -t "${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:latest" \
             "${SRC}"
-      ## Remove kube triggers
+
+      ## Removed Kube-deploys trigger for prod
       # - name: Trigger kube-deploys (update airflow prod custom-values)
       #   env:
       #     PERSONAL_ACCESS_TOKEN: ${{ secrets.PAT_KUBE_DEPLOYS }}
